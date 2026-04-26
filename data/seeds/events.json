@@ -1,0 +1,50 @@
+[
+  {
+    "title": "BangalorePy Monthly Meetup",
+    "organizer": "BangalorePy",
+    "locality": "Koramangala",
+    "weekday": 5,
+    "time": "11:00",
+    "url": "https://www.meetup.com/bangalorepy/"
+  },
+  {
+    "title": "BLR Design & Frontend Circle",
+    "organizer": "Community Tech Collective",
+    "locality": "Indiranagar",
+    "weekday": 3,
+    "time": "19:00",
+    "url": "https://www.meetup.com/"
+  },
+  {
+    "title": "Open Source Friday Bangalore",
+    "organizer": "FOSS United Bengaluru",
+    "locality": "HSR Layout",
+    "weekday": 4,
+    "time": "18:30",
+    "url": "https://fossunited.org/"
+  },
+  {
+    "title": "Startup Demo Night Bengaluru",
+    "organizer": "Local Founders Network",
+    "locality": "Koramangala",
+    "weekday": 2,
+    "time": "18:00",
+    "url": "https://hasgeek.com/"
+  },
+  {
+    "title": "Data Science Bangalore Study Jam",
+    "organizer": "DSBLR Community",
+    "locality": "Whitefield",
+    "weekday": 6,
+    "time": "10:30",
+    "url": "https://www.meetup.com/"
+  },
+  {
+    "title": "GIDS Community Watch Party",
+    "organizer": "GIDS Enthusiasts",
+    "locality": "Jayanagar",
+    "weekday": 1,
+    "time": "19:30",
+    "url": "https://www.gidsummit.com/"
+  }
+]
